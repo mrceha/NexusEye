@@ -1,0 +1,303 @@
+════════════════════════════════════════════════════════════════════════
+                              NOTICE
+
+                    NexusEye — Internet Device Search Engine
+
+                    Copyright (c) 2026 mrceha
+                    https://github.com/mrceha
+                    https://github.com/mrceha/NexusEye
+
+                    All Rights Reserved Unless Licensed.
+════════════════════════════════════════════════════════════════════════
+
+
+This NOTICE file is a legally binding component of the NexusEye software
+distribution. Its terms are incorporated by reference into the license
+(AGPL-3.0) under which this software is distributed. Removal, alteration,
+or failure to comply with this NOTICE constitutes a violation of the
+license and may result in the termination of your rights under it.
+
+This file MUST be included, unmodified, in all copies, forks,
+redistributions, and derivative works of this software, in whole or in
+part, in any medium or format.
+
+
+────────────────────────────────────────────────────────────────────────
+  1. ORIGINAL AUTHORSHIP & INTELLECTUAL PROPERTY
+────────────────────────────────────────────────────────────────────────
+
+NexusEye was created, designed, architected, and engineered by:
+
+    mrceha
+    GitHub: https://github.com/mrceha
+    Repository: https://github.com/mrceha/NexusEye
+
+The following components are the original intellectual property of the
+author listed above and are protected by applicable copyright law:
+
+    • Backend API server and all REST endpoints
+    • Asynchronous port scanning engine
+    • Protocol-aware banner grabbing system
+    • Service detection engine and signature database
+    • Nmap and Masscan integration wrappers
+    • GeoIP, DNS, WHOIS, and CVE enrichment pipeline
+    • Elasticsearch index mappings and query engine
+    • Celery distributed task queue configuration
+    • WebSocket real-time progress system
+    • PostgreSQL database schema and models
+    • Pydantic schema definitions
+    • Frontend React application and all components
+    • CSS design system and visual identity
+    • UI/UX design, layout, and interaction patterns
+    • Project architecture and file structure
+    • Docker Compose orchestration configuration
+    • All documentation, including README.md
+
+No claim of original authorship may be made by any other party for the
+above components unless such party has obtained explicit written
+permission from the original author.
+
+
+────────────────────────────────────────────────────────────────────────
+  2. MANDATORY ATTRIBUTION REQUIREMENTS
+────────────────────────────────────────────────────────────────────────
+
+Any person, organization, company, or entity that uses, copies, modifies,
+merges, publishes, distributes, sublicenses, hosts, deploys, or creates
+derivative works based on this software ("Downstream Users") MUST comply
+with ALL of the following attribution requirements:
+
+
+  2.1  SOURCE CODE ATTRIBUTION
+
+       (a)  All copyright headers present in source files MUST be
+            preserved in their original form. They may NOT be modified,
+            obscured, removed, or replaced.
+
+       (b)  This NOTICE file MUST be included, in its entirety and
+            without modification, in all copies or substantial portions
+            of the software.
+
+       (c)  The LICENSE file MUST accompany all distributions.
+
+       (d)  Any new files added to a derivative work MUST include
+            the following header:
+
+                Based on NexusEye — Copyright (c) 2026 mrceha
+                https://github.com/mrceha/NexusEye
+                Licensed under AGPL-3.0. See LICENSE and NOTICE.
+
+
+  2.2  USER INTERFACE ATTRIBUTION
+
+       Any user-facing interface — including but not limited to web
+       applications, mobile applications, desktop applications, CLI
+       tools, API responses, dashboards, or embedded widgets — that is
+       derived from, based on, or incorporates any portion of this
+       software MUST display the following attribution:
+
+            "Powered by NexusEye — Created by mrceha"
+
+       This attribution MUST be:
+
+       (a)  Visible to end users without requiring additional navigation
+            (e.g., in a page footer, sidebar, about section, or
+            persistent UI element).
+
+       (b)  Rendered in a legible font size (no smaller than 11px or
+            equivalent).
+
+       (c)  Not hidden, obscured, or made invisible through CSS
+            properties (e.g., display:none, visibility:hidden,
+            opacity:0, or equivalent techniques).
+
+       (d)  A clickable hyperlink to:
+            https://github.com/mrceha/NexusEye
+
+       (e)  Present on every page or screen of the application, OR
+            prominently displayed on the application's primary landing
+            page and any "About" or "Credits" page.
+
+
+  2.3  DOCUMENTATION ATTRIBUTION
+
+       Any README, wiki, documentation site, blog post, article,
+       academic paper, presentation, or marketing material that
+       describes, references, or promotes a derivative work MUST include
+       the following statement:
+
+            "Based on NexusEye by mrceha
+             (https://github.com/mrceha/NexusEye)"
+
+       This statement must appear in a prominent location (e.g., the
+       first section, introduction, or credits section).
+
+
+  2.4  API & SERVICE ATTRIBUTION
+
+       If this software is deployed as a hosted service, SaaS product,
+       API, or any form of network-accessible application:
+
+       (a)  API responses MUST include the following HTTP header:
+                X-Powered-By: NexusEye (https://github.com/mrceha/NexusEye)
+
+       (b)  The service's public-facing documentation or landing page
+            MUST include the attribution specified in Section 2.3.
+
+       (c)  Per the terms of AGPL-3.0, the complete corresponding
+            source code of the modified version MUST be made available
+            to all users who interact with the service over a network.
+
+
+  2.5  REPOSITORY & DISTRIBUTION ATTRIBUTION
+
+       Any fork, mirror, redistribution, or repackaging of this software
+       on any platform (including but not limited to GitHub, GitLab,
+       Bitbucket, Docker Hub, npm, PyPI, or any package registry) MUST:
+
+       (a)  Retain the original repository URL in the description or
+            README:
+                https://github.com/mrceha/NexusEye
+
+       (b)  Not present the software in a manner that implies original
+            authorship by any party other than mrceha.
+
+       (c)  Not use the name "NexusEye" in a way that suggests official
+            endorsement or affiliation with the original author without
+            written permission.
+
+
+────────────────────────────────────────────────────────────────────────
+  3. PROHIBITED ACTIONS
+────────────────────────────────────────────────────────────────────────
+
+The following actions are expressly PROHIBITED without prior written
+consent from the original author (mrceha):
+
+  (a)  Removing, modifying, or obscuring any copyright notices,
+       attribution text, or credit references in the source code,
+       documentation, or user interface.
+
+  (b)  Claiming original authorship of this software or any substantial
+       portion thereof.
+
+  (c)  Using the name "NexusEye", the NexusEye logo, or associated
+       branding to endorse or promote derivative products without
+       written permission.
+
+  (d)  Redistributing this software under a different license that
+       does not preserve these attribution requirements.
+
+  (e)  Selling, sublicensing, or commercially distributing this
+       software or derivative works without complying with all
+       attribution requirements in Section 2 and all terms of
+       the AGPL-3.0 license.
+
+  (f)  Creating a "white-label" version of this software that removes
+       all references to the original author and project.
+
+
+────────────────────────────────────────────────────────────────────────
+  4. ENFORCEMENT & REMEDIES
+────────────────────────────────────────────────────────────────────────
+
+  4.1  AUTOMATIC LICENSE TERMINATION
+
+       Failure to comply with any of the requirements in this NOTICE
+       automatically terminates your rights under the AGPL-3.0 license.
+       Upon termination, you must immediately:
+
+       (a)  Cease all use, distribution, and deployment of the software
+            and any derivative works.
+
+       (b)  Remove all copies of the software from your systems,
+            repositories, and services.
+
+       (c)  Destroy any compiled or packaged versions of the software
+            in your possession.
+
+
+  4.2  CURE PERIOD
+
+       If you become aware of a violation (or are notified by the
+       original author), you have 30 (thirty) calendar days to cure the
+       violation. If the violation is fully cured within this period,
+       your license is automatically reinstated. If the violation is not
+       cured within 30 days, termination becomes permanent and
+       irrevocable.
+
+
+  4.3  LEGAL ACTION
+
+       The original author reserves the right to pursue legal remedies,
+       including but not limited to:
+
+       (a)  Injunctive relief to prevent further distribution of
+            non-compliant derivative works.
+
+       (b)  Statutory damages for copyright infringement under
+            applicable law.
+
+       (c)  Recovery of reasonable attorney's fees and costs.
+
+       (d)  Issuance of DMCA takedown notices (or equivalent under
+            local law) for non-compliant repositories, packages,
+            or hosted services.
+
+
+────────────────────────────────────────────────────────────────────────
+  5. THIRD-PARTY COMPONENTS
+────────────────────────────────────────────────────────────────────────
+
+NexusEye incorporates or interfaces with the following third-party
+software. Each is subject to its own license:
+
+  Component              License          Copyright Holder
+  ─────────────────────  ───────────────  ───────────────────────────
+  FastAPI                MIT              Sebastián Ramírez
+  Uvicorn                BSD-3-Clause     Encode
+  SQLAlchemy             MIT              Mike Bayer
+  Pydantic               MIT              Samuel Colvin
+  Elasticsearch-py       Apache-2.0       Elasticsearch B.V.
+  Celery                 BSD-3-Clause     Ask Solem
+  Redis-py               MIT              Redis Inc.
+  python-jose            MIT              Michael Davis
+  passlib                BSD-3-Clause     Eli Collins
+  GeoIP2                 Apache-2.0       MaxMind Inc.
+  React                  MIT              Meta Platforms Inc.
+  Vite                   MIT              Evan You
+  Framer Motion          MIT              Framer B.V.
+  Recharts               MIT              recharts team
+  Lucide React           ISC              Lucide Contributors
+  Axios                  MIT              Matt Zabriskie
+  React Router           MIT              Remix Software
+
+The inclusion of third-party components does not imply endorsement by
+their respective authors or organizations.
+
+
+────────────────────────────────────────────────────────────────────────
+  6. CONTACT
+────────────────────────────────────────────────────────────────────────
+
+For licensing inquiries, attribution questions, commercial use
+permissions, or to report a violation:
+
+    GitHub:  https://github.com/mrceha
+    Issues:  https://github.com/mrceha/NexusEye/issues
+    Email:   Contact via GitHub profile
+
+
+────────────────────────────────────────────────────────────────────────
+  7. ACKNOWLEDGMENT
+────────────────────────────────────────────────────────────────────────
+
+By using, copying, modifying, or distributing this software, you
+acknowledge that you have read, understood, and agree to be bound by
+the terms of this NOTICE and the accompanying AGPL-3.0 license.
+
+
+════════════════════════════════════════════════════════════════════════
+  NexusEye — Designed & Engineered by mrceha
+  Copyright (c) 2026 mrceha. All rights reserved unless licensed.
+════════════════════════════════════════════════════════════════════════

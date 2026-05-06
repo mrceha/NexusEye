@@ -1,3 +1,7 @@
+/* NexusEye — Copyright (c) 2026 mrceha (https://github.com/mrceha)
+ * Licensed under AGPL-3.0. See LICENSE and NOTICE files.
+ * Attribution required — see NOTICE for terms. */
+
 import { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { MapPin, Shield, Clock, Globe, Server, Terminal, ExternalLink, Copy } from 'lucide-react';

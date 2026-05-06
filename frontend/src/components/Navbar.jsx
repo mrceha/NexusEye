@@ -1,3 +1,7 @@
+/* NexusEye — Copyright (c) 2026 mrceha (https://github.com/mrceha)
+ * Licensed under AGPL-3.0. See LICENSE and NOTICE files.
+ * Attribution required — see NOTICE for terms. */
+
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Search, Globe, BarChart3, Radar, Compass, LogOut, User } from 'lucide-react';
 import { motion } from 'framer-motion';

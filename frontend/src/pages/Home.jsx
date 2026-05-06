@@ -1,3 +1,7 @@
+/* NexusEye — Copyright (c) 2026 mrceha (https://github.com/mrceha)
+ * Licensed under AGPL-3.0. See LICENSE and NOTICE files.
+ * Attribution required — see NOTICE for terms. */
+
 import { useNavigate } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Server, Shield, Globe, Terminal, Database, Camera } from 'lucide-react';

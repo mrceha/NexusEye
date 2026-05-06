@@ -1,3 +1,7 @@
+/* NexusEye — Copyright (c) 2026 mrceha (https://github.com/mrceha)
+ * Licensed under AGPL-3.0. See LICENSE and NOTICE files.
+ * Attribution required — see NOTICE for terms. */
+
 import { useState, useEffect } from 'react';
 import { BarChart3, Server, Globe, Wifi, Shield, TrendingUp } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from 'recharts';
