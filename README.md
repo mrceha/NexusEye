@@ -1,66 +1,61 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mrceha/NexusEye/main/frontend/public/favicon.svg" alt="NexusEye Logo" width="120" height="120" />
-
 # ＮＥＸＵＳＥＹＥ
 
-**The Ultimate Open-Source Internet Intelligence Platform.**
+**The Self-Hosted Internet Intelligence Engine**
 
-[![License: AGPL 3.0](https://img.shields.io/badge/License-AGPL%203.0-00f0ff.svg?style=for-the-badge&logoColor=white&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJhMTAgMTAgMCAxIDAgMTAgMTBBMTAgMTAgMCAwIDAgMTIgMnptMCAxOGE4IDggMCAxIDEgOC04IDggOCAwIDAgMS04IDh6IiBmaWxsPSIjZmZmIi8+PC9zdmc+)](LICENSE)
+<img src="docs/assets/hero.png" width="100%" alt="NexusEye Interface" style="border-radius: 12px; margin: 20px 0; box-shadow: 0 0 40px rgba(0, 240, 255, 0.2);" />
+
+[![License](https://img.shields.io/badge/License-AGPL%203.0-00f0ff.svg?style=for-the-badge&logoColor=white)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.12+-8b5cf6.svg?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![React](https://img.shields.io/badge/React-18-ff2a5f.svg?style=for-the-badge&logo=react&logoColor=white)](https://react.dev)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.115-00e676.svg?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![Docker Ready](https://img.shields.io/badge/Docker-Ready-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.115-ff2a5f.svg?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![React](https://img.shields.io/badge/React-18-00e676.svg?style=for-the-badge&logo=react&logoColor=white)](https://react.dev)
 
-<br/>
-
-> **Scan networks. Discover services. Detect vulnerabilities. Visualize everything.**<br/>
-> NexusEye is your self-hosted, ultra-premium alternative to Shodan and Censys, built entirely from the ground up.
-
-<br/>
-
-[Features](#-features) •
-[Architecture](#-architecture) •
-[Quick Start](#-quick-start) •
-[Search Syntax](#-search-syntax) •
-[API Reference](#-api-reference)
+> *Unprecedented visibility into internet-connected devices. Discover services, aggregate banners, and match vulnerabilities at scale—all from your own infrastructure.*
 
 </div>
 
 ---
 
+## ⚡ What is NexusEye?
+
+NexusEye is an **open-source, high-performance reconnaissance platform** designed to be your private alternative to tools like Shodan, Censys, or ZoomEye. 
+
+Built for penetration testers, security researchers, and network administrators, it combines an asynchronous network scanning engine with an Elasticsearch-powered analytical backend and a cinematic, cyber-luxury frontend interface.
+
+### The Problem It Solves
+Public search engines rate-limit your queries, obscure data behind enterprise paywalls, and force you to share your reconnaissance targets with a third party. NexusEye brings that capability **in-house**. You define the targets, you control the data, and you search without limits.
+
 <br/>
 
-## ✨ Features
-
-NexusEye isn't just a scanner; it's a complete, end-to-end intelligence engine wrapped in an editorial, cyber-luxury interface.
+## 🎯 Key Capabilities
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔍 Unparalleled Visibility
-* **Shodan-Style Search:** Query `port:22 country:US` and search millions of banners instantly.
+### 🔍 Deep Search Capabilities
 * **Elasticsearch Core:** Lightning-fast full-text search across aggregated device data.
-* **Faceted Filtering:** Drill down by open ports, detected services, countries, and products.
+* **Granular Queries:** Search by `port:22`, `country:US`, `service:ssh`, or `has_vuln:true`.
+* **Faceted Filtering:** Real-time sidebars allowing you to drill down into millions of records.
 
-### 📡 High-Velocity Scanning
-* **Async TCP Engine:** Achieve 500+ concurrent connections via Python `asyncio`.
-* **Deep Probing:** Protocol-aware banner grabber designed for 30+ services (HTTP, SSH, Redis, etc.).
-* **Nmap & Masscan Integrated:** Leverage industry-standard tools for deep OS fingerprinting and ultra-fast discovery.
+### 📡 High-Velocity Async Scanner
+* **Concurrent Execution:** Achieve 500+ concurrent TCP connections via Python `asyncio`.
+* **Protocol-Aware Grabbing:** Automatically interact with and pull banners from 30+ services.
+* **Masscan & Nmap Integration:** Leverage industry-standard tools for extreme host discovery and deep OS fingerprinting.
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ Threat Intelligence
-* **Automated CVE Matching:** Instantly cross-reference detected services with known vulnerabilities.
-* **CVSS Scoring:** Prioritize threats with built-in severity classification and NVD linking.
-* **Geo & Network Enrichment:** Automatic MaxMind GeoIP (City/ASN), reverse DNS, and WHOIS lookups.
+### 🛡️ Automated Threat Intelligence
+* **CVE Matching Engine:** Instantly cross-reference detected services and versions with known vulnerabilities.
+* **CVSS Scoring:** Prioritize critical threats with built-in severity classification.
+* **Global Enrichment:** Automatic MaxMind GeoIP (City/ASN), reverse DNS, and WHOIS lookups applied to every discovered host.
 
-### 💎 Premium Interface
-* **React + Framer Motion:** A buttery-smooth, cinematic user experience.
-* **Interactive 3D Globe:** Visualize your targets globally in real-time.
-* **Live Dashboards:** WebSocket-powered scan progress and deep analytical aggregations.
+### 💎 Elite Visual Interface
+* **Cyber-Luxury Aesthetic:** A premium dark-mode UI built with React and Framer Motion.
+* **Interactive 3D Globe:** Visualize your reconnaissance targets globally in real-time.
+* **Live WebSockets:** Watch scan progress, discoveries, and metrics update instantly on your dashboard.
 
 </td>
 </tr>
@@ -68,9 +63,9 @@ NexusEye isn't just a scanner; it's a complete, end-to-end intelligence engine w
 
 <br/>
 
-## 🏗️ Architecture
+## 🏗️ System Architecture
 
-NexusEye employs a highly scalable, distributed microservices architecture, orchestrated via Docker Compose.
+NexusEye employs a scalable microservices architecture orchestrated via Docker Compose.
 
 ```mermaid
 graph TD
@@ -103,15 +98,15 @@ graph TD
 
 <br/>
 
-## 🚀 Quick Start
+## 🚀 Deployment Guide
 
-Deploy the entire stack—database, search engine, task queue, backend, and frontend—in minutes.
+Deploy the entire stack—database, search engine, task queue, backend, and frontend—in minutes using Docker.
 
 ### Prerequisites
+* Docker
+* Docker Compose (v2.0+)
 
-Ensure you have **Docker** and **Docker Compose (v2.0+)** installed.
-
-### One-Command Deployment
+### 1-Minute Launch
 
 ```bash
 # 1. Clone the repository
@@ -121,102 +116,33 @@ cd NexusEye
 # 2. Copy the environment template
 cp .env.example .env
 
-# 3. Launch the stack in detached mode
+# 3. Launch the entire stack in detached mode
 docker compose up -d
 ```
 
-### Accessing the Platform
+### Access Points
 
-| Service | Address | Description |
+| Service | Local URL | Description |
 | :--- | :--- | :--- |
 | **Frontend UI** | [http://localhost:5173](http://localhost:5173) | The primary user interface. |
 | **API Docs** | [http://localhost:8000/api/docs](http://localhost:8000/api/docs) | Interactive Swagger documentation. |
 
-<details>
-<summary><strong>🔧 Manual Setup Instructions (For Development)</strong></summary>
-
 <br/>
 
-If you prefer to run the services locally without Docker:
+## 🔎 Advanced Search Syntax
 
-**1. Backend & Worker**
-```bash
-cd backend
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-
-# Start API
-uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000
-
-# Start Celery Worker (in a new terminal)
-celery -A backend.workers.celery_app worker --loglevel=info --concurrency=4
-```
-
-**2. Frontend**
-```bash
-cd frontend
-npm install
-npm run dev
-```
-</details>
-
-<br/>
-
-## 🔎 Search Syntax
-
-NexusEye features a robust, composable query language designed for precision.
+The NexusEye search bar supports a powerful, composable query language designed for precision targeting.
 
 | Filter | Example | Description |
 | :--- | :--- | :--- |
-| **Free Text** | `apache` | Search across all banners, products, and hostnames. |
-| **Port** | `port:443` | Filter by a specific open port. |
-| **Service** | `service:ssh` | Filter by the detected protocol/service. |
-| **Product** | `product:nginx` | Filter by the identified software product. |
-| **Location** | `country:DE` <br/> `city:Berlin` | Filter by ISO country code or specific city. |
-| **Network** | `asn:13335` <br/> `hostname:*.gov` | Filter by Autonomous System Number or reverse DNS. |
-| **Threats** | `has_vuln:true` | Restrict results to devices with known CVEs. |
-| **Chained** | `nginx country:US port:443 has_vuln:true` | Combine any number of filters for extreme granularity. |
-
-<br/>
-
-## 🔌 API Reference
-
-NexusEye provides a fully documented RESTful API. Below are the core endpoints. See `/api/docs` for the complete specification.
-
-```http
-# Authentication
-POST   /api/auth/register        # Create a new user account
-POST   /api/auth/login           # Obtain a JWT access token
-GET    /api/auth/me              # Retrieve the current user profile
-POST   /api/auth/regenerate-key  # Generate a new static API key
-
-# Intelligence
-GET    /api/search?q=...         # Query the Elasticsearch device index
-GET    /api/devices/{ip}         # Retrieve detailed intelligence for a single IP
-GET    /api/stats                # Retrieve global statistical aggregations
-GET    /api/stats/geo            # Retrieve geolocation data for 3D mapping
-
-# Scanning Operations
-POST   /api/scans                # Dispatch a new network scan task
-GET    /api/scans                # List historical scan jobs
-GET    /api/scans/{id}/progress  # Poll for live scan progress
-DELETE /api/scans/{id}           # Abort an ongoing scan
-```
-
-<br/>
-
-## 🛠️ Tech Stack
-
-| Domain | Technologies Used |
-| :--- | :--- |
-| **Frontend** | React 18, Vite, Framer Motion, Recharts, Lucide Icons |
-| **Backend API** | Python 3.12, FastAPI, Uvicorn, Pydantic v2 |
-| **Database** | PostgreSQL 16, SQLAlchemy (asyncio) |
-| **Search Engine** | Elasticsearch 8.x |
-| **Task Queue** | Celery, Redis |
-| **Reconnaissance** | Asyncio TCP, Nmap, Masscan, Python-Jose (JWT) |
-| **Enrichment** | MaxMind GeoLite2, CVEDetails |
-| **Deployment** | Docker, Docker Compose |
+| **Free Text** | <kbd>apache</kbd> | Search across all banners, products, and hostnames. |
+| **Port** | <kbd>port:443</kbd> | Filter by a specific open TCP/UDP port. |
+| **Service** | <kbd>service:ssh</kbd> | Filter by the detected protocol/service signature. |
+| **Product** | <kbd>product:nginx</kbd> | Filter by the identified software product name. |
+| **Location** | <kbd>country:DE</kbd> | Filter by ISO 3166-1 alpha-2 country code. |
+| **Network** | <kbd>asn:13335</kbd> | Filter by Autonomous System Number. |
+| **Threats** | <kbd>has_vuln:true</kbd> | Restrict results to devices with known CVEs. |
+| **Chained** | <kbd>nginx country:US port:443 has_vuln:true</kbd> | Combine any number of filters for extreme granularity. |
 
 <br/>
 
