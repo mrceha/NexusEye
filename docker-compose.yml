@@ -1,0 +1,113 @@
+version: '3.9'
+
+services:
+  # ── PostgreSQL ─────────────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: nexuseye-postgres
+    environment:
+      POSTGRES_USER: nexuseye
+      POSTGRES_PASSWORD: nexuseye
+      POSTGRES_DB: nexuseye
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nexuseye"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # ── Elasticsearch ──────────────────────────────────
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.0
+    container_name: nexuseye-elasticsearch
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+    ports:
+      - "9200:9200"
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:9200/_cluster/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # ── Redis ──────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: nexuseye-redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  # ── Backend API ────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: nexuseye-api
+    ports:
+      - "8000:8000"
+    environment:
+      - NEXUSEYE_POSTGRES_HOST=postgres
+      - NEXUSEYE_ES_HOST=elasticsearch
+      - NEXUSEYE_REDIS_HOST=redis
+      - NEXUSEYE_DEBUG=true
+    depends_on:
+      postgres:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app/backend
+      - ./data:/app/data
+
+  # ── Celery Worker ──────────────────────────────────
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: nexuseye-worker
+    command: celery -A backend.workers.celery_app worker --loglevel=info --concurrency=4
+    environment:
+      - NEXUSEYE_POSTGRES_HOST=postgres
+      - NEXUSEYE_ES_HOST=elasticsearch
+      - NEXUSEYE_REDIS_HOST=redis
+    depends_on:
+      postgres:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app/backend
+      - ./data:/app/data
+
+  # ── Frontend ───────────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: nexuseye-frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend/src:/app/src
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:
+  esdata:
